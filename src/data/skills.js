@@ -6,7 +6,7 @@ export const skillGroups = [
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs", "JWT Authentication"],
+    items: ["Node.js", "Express.js", "REST APIs", "Session & JWT authentication", "Rate limiting", "express-validator"],
   },
   {
     title: "AI integration",
@@ -14,10 +14,14 @@ export const skillGroups = [
   },
   {
     title: "Database",
-    items: ["MySQL"],
+    items: ["MySQL", "Schema design", "Transactions"],
+  },
+  {
+    title: "Deployment",
+    items: ["AWS EC2", "Nginx", "pm2", "Let's Encrypt", "Linux", "Vercel", "Render"],
   },
   {
     title: "Tools",
-    items: ["Git", "GitHub", "Postman", "Vercel", "Render"],
+    items: ["Git", "GitHub", "GitHub Actions", "ESLint & Prettier", "Postman", "AI-assisted development"],
   },
 ];

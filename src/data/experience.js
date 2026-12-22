@@ -1,6 +1,13 @@
 // Newest first. Each entry renders as one card in the Experience section.
 export const experience = [
   {
+    tag: "Leadership",
+    when: "Nov 2026 – present",
+    title: "Team Lead & Backend Developer — Abe Garage",
+    org: "4-member development team",
+    body: "Designed and built the authentication layer (server-side sessions, scrypt password hashing, rate limiting, one-time password reset, audit log), set up the CI gate, reviewed teammates' pull requests and deployed the application end to end on AWS with Nginx, pm2, MySQL and Let's Encrypt.",
+  },
+  {
     tag: "Training",
     when: "Mar – Oct 2026",
     title: "Full-Stack Web Development Training",
@@ -17,22 +24,22 @@ export const experience = [
   {
     tag: "Business",
     when: "2013 – 2018",
-    title: "Owner & Manager — Elilita Aluminium Wholesale",
+    title: "Founder, Owner & Manager — Elilita Aluminium Wholesale",
     org: "Addis Ababa, Ethiopia",
-    body: "Managed a wholesale business with five employees, overseeing purchasing, inventory, suppliers, customer relationships and daily operations.",
+    body: "Founded and ran a building-materials wholesaler for five years with four staff: purchasing and direct import, pricing, inventory, VAT compliance and a loyal base of contractor customers.",
   },
   {
     tag: "Engineering",
     when: "2008 – 2013",
-    title: "Technical Team Lead — Semaria Engineering",
+    title: "Electrical Team Lead — Semaria Engineering",
     org: "Addis Ababa, Ethiopia",
-    body: "Led a team of six people, coordinating electrical installation design, technical supervision and engineering projects.",
+    body: "Promoted after one year to lead three engineers and three site electricians: designed lighting and power-distribution systems for residential buildings, reviewed every drawing before release and supervised installation on site.",
   },
   {
     tag: "Degree",
-    when: "June 2008",
+    when: "2004 – 2008",
     title: "B.Sc. Electrical Engineering",
     org: "Haramaya University, Ethiopia",
-    body: "Graduated June 2008 (2000 E.C.).",
+    body: "GPA 3.42 / 4.00, English-medium. Coursework included Object Oriented Programming, Data Structures, Computer Architecture and Computer Networks.",
   },
 ];

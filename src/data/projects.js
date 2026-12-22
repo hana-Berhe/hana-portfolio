@@ -1,7 +1,7 @@
 import evangadiForumShot from "../assets/evangadi-forum.webp";
 import chatgptCloneShot from "../assets/chatgpt-clone.webp";
 import streamflexShot from "../assets/streamflex.webp";
-import abeGarageShot from "../assets/abe-garage.png";
+import abeGarageShot from "../assets/abe-garage.webp";
 
 export const projects = [
   {
@@ -9,6 +9,7 @@ export const projects = [
     featured: true,
     name: "Abe Garage",
     tags: [
+      { label: "Flagship", tone: "violet" },
       { label: "Live on AWS", tone: "violet" },
       { label: "Team lead", tone: "pink" },
     ],
@@ -30,13 +31,12 @@ export const projects = [
     liveUrl: "https://garage.hanadev.dev",
     repoUrl: "https://github.com/abe-garage-team/abe-garage",
   },
-
   {
     id: "evangadi-forum",
     featured: true,
     name: "Evangadi Forum",
     tags: [
-      { label: "Flagship", tone: "violet" },
+      { label: "AI", tone: "violet" },
       { label: "Team lead", tone: "pink" },
     ],
     description:
