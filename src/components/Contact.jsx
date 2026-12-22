@@ -24,7 +24,7 @@ export default function Contact() {
             Let's build something <span className="text-violet">together</span>.
           </h2>
           <p className="max-w-[560px] text-lg text-muted">
-            I'm looking for a junior full-stack role or internship where I can
+            I'm looking for a full-stack role or internship where I can
             contribute, learn from experienced engineers, and grow.
           </p>
         </div>

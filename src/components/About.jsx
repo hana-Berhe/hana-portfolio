@@ -2,7 +2,7 @@ import SectionHeading from "./SectionHeading.jsx";
 import { profile } from "../data/profile.js";
 
 const facts = [
-  { label: "Role", value: "Junior Full-Stack Developer" },
+  { label: "Role", value: "Full-Stack Developer" },
   {
     label: "Education",
     value: "B.Sc. Electrical Engineering, Haramaya University",
@@ -27,8 +27,8 @@ export default function About() {
               An electrical engineer who found her craft in building software.
             </p>
             <p>
-              I’m a junior full-stack developer based in Winnipeg, Canada, with
-              a background in electrical engineering, technical leadership, and
+              I’m a full-stack developer based in Winnipeg, Canada, with a
+              background in electrical engineering, technical leadership, and
               business management.
             </p>
             <p>
