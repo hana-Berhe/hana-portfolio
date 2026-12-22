@@ -2,7 +2,7 @@ import SectionHeading from "./SectionHeading.jsx";
 import { profile } from "../data/profile.js";
 
 const facts = [
-  { label: "Role", value: "Full-Stack Developer" },
+  { label: "Role", value: "Junior Full-Stack Developer" },
   {
     label: "Education",
     value: "B.Sc. Electrical Engineering, Haramaya University",
@@ -27,13 +27,15 @@ export default function About() {
               An electrical engineer who found her craft in building software.
             </p>
             <p>
-              I’m a full-stack developer based in Winnipeg, Canada, with a
-              background in electrical engineering, technical leadership, and
+              I’m a full-stack developer based in Winnipeg, Canada, with
+              a background in electrical engineering, technical leadership, and
               business management.
             </p>
             <p>
-              After six months of full-stack development training, I’ve built
-              applications using React, Node.js, Express, MySQL, and Gemini AI.
+              Since completing six months of full-stack training, I’ve built and
+              deployed applications with React, Node.js, Express, MySQL and Gemini
+              AI — most recently a production system on AWS with its own
+              authentication, rate limiting and audit logging.
             </p>
             <p>
               I enjoy solving complex problems, understanding how systems work,

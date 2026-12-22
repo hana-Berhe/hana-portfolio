@@ -34,9 +34,9 @@ export default function Hero() {
         </div>
 
         <p className="max-w-[560px] text-[19px] text-muted">
-          I build full-stack web apps with React, Node.js and MySQL, including AI features like
-          semantic search and RAG. Most recently, I led an 8-member team to ship an AI-powered
-          developer forum.
+          I build and deploy full-stack web apps with React, Node.js and MySQL, including AI
+          features like semantic search and RAG. Most recently, I led a 4-person team to ship a
+          garage management system, designed its authentication layer and deployed it on AWS.
         </p>
 
         <div className="flex flex-wrap items-center gap-3.5 pt-1.5">
