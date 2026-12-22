@@ -1,8 +1,36 @@
 import evangadiForumShot from "../assets/evangadi-forum.webp";
 import chatgptCloneShot from "../assets/chatgpt-clone.webp";
 import streamflexShot from "../assets/streamflex.webp";
+import abeGarageShot from "../assets/abe-garage.png";
 
 export const projects = [
+  {
+    id: "abe-garage",
+    featured: true,
+    name: "Abe Garage",
+    tags: [
+      { label: "Live on AWS", tone: "violet" },
+      { label: "Team lead", tone: "pink" },
+    ],
+    description:
+      "A garage management system for customers, vehicles, work orders and technician jobs — deployed end to end on AWS.",
+    features: [
+      "Server-side sessions",
+      "Rate limiting",
+      "One-time password reset",
+      "Role-based access",
+      "Technician job board",
+      "45-endpoint REST API",
+    ],
+    role: "Team lead and backend developer on a 4-person team. Designed and built the authentication layer (scrypt, signed HttpOnly cookies, audit log) and the CI gate, then deployed it on a single EC2 instance with Nginx, pm2, MySQL and Let's Encrypt.",
+    stack: ["React", "Node.js", "Express", "MySQL", "AWS EC2", "Nginx"],
+    image: abeGarageShot,
+    imageAlt:
+      "Abe Garage home page: hero banner with the garage's services and a Check my car tracker",
+    liveUrl: "https://garage.hanadev.dev",
+    repoUrl: "https://github.com/abe-garage-team/abe-garage",
+  },
+
   {
     id: "evangadi-forum",
     featured: true,
