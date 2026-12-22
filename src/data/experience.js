@@ -40,6 +40,6 @@ export const experience = [
     when: "2004 – 2008",
     title: "B.Sc. Electrical Engineering",
     org: "Haramaya University, Ethiopia",
-    body: "GPA 3.42 / 4.00, English-medium. Coursework included Object Oriented Programming, Data Structures, Computer Architecture and Computer Networks.",
+    body: "Four-year engineering degree with coursework in Object Oriented Programming, Data Structures, Computer Architecture and Computer Networks.",
   },
 ];
