@@ -9,7 +9,7 @@ My personal portfolio as a full-stack developer, built with React and Vite.
 | Project | Description | Live |
 | --- | --- | --- |
 | **Abe Garage** | Garage management system with server-side sessions, rate limiting and role-based access, deployed end to end on AWS (React, Express, MySQL, Nginx, pm2) | [Open](https://garage.hanadev.dev) |
-| **Evangadi Forum** | AI-powered Q&A forum with semantic search and PDF RAG (React, Express, MySQL, Gemini API) | [Open](https://evangadi-forum-xi-jade.vercel.app) |
+| **Evangadi Forum** | AI-powered Q&A forum with semantic search and PDF RAG (React, Express, MySQL, Gemini API) · [code](https://github.com/hana-Berhe/evangadi-forum-ai) | [Open](https://evangadi-forum-xi-jade.vercel.app) |
 | **ChatGPT Clone** | AI chat app with saved conversations (React, Express, MySQL, Gemini API) | [Open](https://gptclone-ko8o.onrender.com) |
 | **StreamFlex** | Movie streaming UI with login, My List, ratings and AI picks (React, Express, MySQL, TMDB) | [Open](https://streamflix-five-delta.vercel.app) |
 

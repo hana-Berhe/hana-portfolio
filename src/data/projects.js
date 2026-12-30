@@ -47,15 +47,15 @@ export const projects = [
       "AI assistant with citations",
       "Answer Fit check",
       "Discussion rooms",
-      "69 automated tests",
+      "101 automated tests, CI on every PR",
     ],
-    role: "Led the 8-member team across four milestones: Trello tasks, three check-ins a week, every pull request reviewed and merged. Built the project scaffolding, the Answer Fit assessment, the RAG Documents page, the AI chat service (parallel search, privacy lock, citation check, rate limit) and the discussion-room messaging API.",
+    role: "Led the 8-member team across four milestones: Trello tasks, three check-ins a week, every pull request reviewed and merged. Built the project scaffolding, the Answer Fit assessment, the RAG Documents page, the AI chat service (parallel search, privacy lock, citation check, rate limit) and the discussion-room messaging API. After the course code review, hardened the deployment alone: split rate limiters, expired-vs-invalid token handling, CORS allow-list, database TLS, proxy-aware limits, with tests for each.",
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "pdf-parse"],
     image: evangadiForumShot,
     imageAlt:
       "Evangadi Forum dashboard: a personal greeting, forum stats, and a discussion feed with keyword and semantic search",
     liveUrl: "https://evangadi-forum-xi-jade.vercel.app",
-    repoUrl: "https://github.com/hana-Berhe/EvangadiForum",
+    repoUrl: "https://github.com/hana-Berhe/evangadi-forum-ai",
   },
   {
     id: "chatgpt-clone",
