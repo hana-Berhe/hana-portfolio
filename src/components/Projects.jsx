@@ -7,8 +7,12 @@ export default function Projects() {
   const others = projects.filter((p) => !p.featured);
 
   return (
-    <section id="projects" aria-labelledby="projects-title" className="border-t border-line-soft bg-ink-2">
-      <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 md:py-28">
+    <section
+      id="projects"
+      aria-labelledby="projects-title"
+      className="border-t border-line-soft bg-ink-2"
+    >
+      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 md:py-20">
         <SectionHeading
           id="projects-title"
           title="Featured"

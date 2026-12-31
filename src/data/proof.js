@@ -1,0 +1,25 @@
+// Numbers a reviewer can check on GitHub. Update the date in Hero.jsx when you refresh them.
+const garage = "https://github.com/abe-garage-team/abe-garage/pulls?q=is%3Apr";
+const forum = "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr";
+
+export const proof = [
+  {
+    value: "39 / 67",
+    label: "Abe Garage pull requests I authored",
+    href: `${garage}+author%3Ahana-Berhe`,
+  },
+  {
+    value: "40",
+    label: "teammates' pull requests I merged on Evangadi Forum (8 people)",
+    href: `${forum}+is%3Amerged+-author%3Ahana-Berhe`,
+  },
+  {
+    value: "61 / 115",
+    label: "Evangadi Forum pull requests I authored",
+    href: `${forum}+author%3Ahana-Berhe`,
+  },
+  {
+    value: "187",
+    label: "automated tests across the two projects, CI on every pull request",
+  },
+];

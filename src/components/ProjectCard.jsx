@@ -18,15 +18,40 @@ function Screenshot({ project, className = "" }) {
     );
   }
   return (
-    <img
-      src={project.image}
-      alt={project.imageAlt}
-      loading="lazy"
-      decoding="async"
-      width="1310"
-      height="819"
-      className={`aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top ${className}`}
-    />
+    <figure className={`flex flex-col gap-3 ${className}`}>
+      <img
+        src={project.image}
+        alt={project.imageAlt}
+        loading="lazy"
+        decoding="async"
+        width="1310"
+        height="819"
+        className="aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top"
+      />
+      {project.imageCaption && (
+        <figcaption className="font-mono text-[12px] text-subtle">
+          {project.imageCaption}
+        </figcaption>
+      )}
+      {project.secondImage && (
+        <>
+          <img
+            src={project.secondImage}
+            alt={project.secondImageAlt}
+            loading="lazy"
+            decoding="async"
+            width="1310"
+            height="819"
+            className="aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top"
+          />
+          {project.secondImageCaption && (
+            <figcaption className="font-mono text-[12px] text-subtle">
+              {project.secondImageCaption}
+            </figcaption>
+          )}
+        </>
+      )}
+    </figure>
   );
 }
 
@@ -47,7 +72,7 @@ export default function ProjectCard({ project }) {
     >
       <Screenshot
         project={project}
-        className={featured ? "lg:w-[54%] lg:shrink-0" : ""}
+        className={featured ? "lg:w-[54%] lg:shrink-0 lg:self-start" : ""}
       />
 
       <div className="flex min-w-0 flex-col gap-4">
@@ -83,6 +108,20 @@ export default function ProjectCard({ project }) {
             <dt className="w-[52px] shrink-0 font-semibold text-white">Role</dt>
             <dd className="text-muted">{project.role}</dd>
           </div>
+          {project.highlights && (
+            <div className="flex gap-3">
+              <dt className="w-[52px] shrink-0 font-semibold text-white">
+                Work
+              </dt>
+              <dd className="min-w-0">
+                <ul className="flex list-disc flex-col gap-1.5 pl-4 text-muted marker:text-violet-tint">
+                  {project.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
           <div className="flex gap-3">
             <dt className="w-[52px] shrink-0 font-semibold text-white">
               Stack
@@ -90,6 +129,24 @@ export default function ProjectCard({ project }) {
             <dd className="text-muted">{project.stack.join(" · ")}</dd>
           </div>
         </dl>
+
+        {project.proof && (
+          <p className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-[13px] text-muted">
+            <span className="text-subtle">Proof:</span>
+            {project.proof.map((link) => (
+              <a
+                key={link.url}
+                href={link.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 text-violet-tint underline-offset-4 hover:text-white hover:underline"
+              >
+                {link.label} <ArrowUpRight size={12} aria-hidden />
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            ))}
+          </p>
+        )}
 
         {project.stats && (
           <p className="flex flex-wrap gap-x-5 gap-y-1.5 font-mono text-[13px] text-pink-soft">
