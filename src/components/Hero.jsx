@@ -1,5 +1,5 @@
-import { ArrowRight, Download } from "lucide-react";
-import photo from "../assets/hana-berhe.webp";
+import { ArrowRight, Download, ArrowUpRight } from "lucide-react";
+import { proof } from "../data/proof.js";
 import { profile } from "../data/profile.js";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons.jsx";
 
@@ -11,7 +11,7 @@ export default function Hero() {
     <section
       id="top"
       aria-labelledby="hero-title"
-      className="mx-auto grid max-w-[1180px] items-center gap-16 px-5 pb-28 pt-16 sm:px-8 md:pt-24 lg:grid-cols-[1fr_400px]"
+      className="mx-auto grid max-w-[1180px] items-center gap-16 px-5 pb-28 pt-16 sm:px-8 md:pt-24 lg:grid-cols-[1fr_400px] lg:items-start"
     >
       <div className="flex flex-col gap-6">
         <p className="inline-flex items-center gap-2.5 font-mono text-[13px] text-muted">
@@ -35,8 +35,9 @@ export default function Hero() {
 
         <p className="max-w-[560px] text-[19px] text-muted">
           I build and deploy full-stack web apps with React, Node.js and MySQL, including AI
-          features like semantic search and RAG. Most recently, I led a 4-person team to ship a
-          garage management system, designed its authentication layer and deployed it on AWS.
+          features like semantic search and RAG. Most recently, on a 4-person team, I built the
+          authentication and security layer, the frontend foundation and the AWS deployment of a
+          garage management system that is live today.
         </p>
 
         <div className="flex flex-wrap items-center gap-3.5 pt-1.5">
@@ -62,20 +63,40 @@ export default function Hero() {
         </div>
       </div>
 
-      <figure className="relative mx-auto w-full max-w-[380px]">
-        <img
-          src={photo}
-          alt="Hana Berhe"
-          width="576"
-          height="720"
-          fetchPriority="high"
-          className="aspect-[4/5] w-full rounded-t-[200px] rounded-b-3xl border border-line bg-raised object-cover object-[40%_20%] outline outline-1 outline-offset-[12px] outline-violet"
-        />
-        <figcaption className="absolute bottom-9 left-2 flex flex-col gap-0.5 rounded-2xl border border-line bg-raised px-4 py-3 sm:-left-3">
-          <span className="font-mono text-[11px] text-muted">Background</span>
-          <span className="text-sm font-semibold text-white">Electrical Eng. → Software</span>
-        </figcaption>
-      </figure>
+      <aside
+        aria-labelledby="proof-title"
+        className="card-3d flex w-full max-w-[400px] flex-col gap-4 rounded-3xl p-6 lg:justify-self-end"
+      >
+        <p id="proof-title" className="font-mono text-[12px] uppercase tracking-[0.12em] text-muted">
+          On GitHub, verifiable
+        </p>
+        <ul className="flex flex-col divide-y divide-line">
+          {proof.map((item) => (
+            <li key={item.label} className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0">
+              <div className="flex flex-col gap-0.5">
+                <span className="font-display text-[26px] font-bold leading-none text-white">
+                  {item.value}
+                </span>
+                <span className="text-[14px] text-muted">{item.label}</span>
+              </div>
+              {item.href && (
+                <a
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex shrink-0 items-center gap-1 font-mono text-[12px] text-violet-tint hover:text-white"
+                >
+                  see it <ArrowUpRight size={12} aria-hidden />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+        <p className="font-mono text-[12px] text-subtle">
+          Electrical engineer → software · counts as of Dec 30, 2026
+        </p>
+      </aside>
     </section>
   );
 }

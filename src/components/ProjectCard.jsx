@@ -91,6 +91,24 @@ export default function ProjectCard({ project }) {
           </div>
         </dl>
 
+        {project.proof && (
+          <p className="flex flex-wrap items-center gap-x-4 gap-y-1.5 font-mono text-[13px] text-muted">
+            <span className="text-subtle">Proof:</span>
+            {project.proof.map((link) => (
+              <a
+                key={link.url}
+                href={link.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 text-violet-tint underline-offset-4 hover:text-white hover:underline"
+              >
+                {link.label} <ArrowUpRight size={12} aria-hidden />
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            ))}
+          </p>
+        )}
+
         {project.stats && (
           <p className="flex flex-wrap gap-x-5 gap-y-1.5 font-mono text-[13px] text-pink-soft">
             {project.stats.map((stat) => (

@@ -11,7 +11,7 @@ export const projects = [
     tags: [
       { label: "Flagship", tone: "violet" },
       { label: "Live on AWS", tone: "violet" },
-      { label: "Team lead", tone: "pink" },
+      { label: "Security & deployment", tone: "pink" },
     ],
     description:
       "A garage management system for customers, vehicles, work orders and technician jobs — deployed end to end on AWS.",
@@ -23,7 +23,11 @@ export const projects = [
       "Technician job board",
       "45-endpoint REST API",
     ],
-    role: "Team lead and backend developer on a 4-person team. Designed and built the authentication layer (scrypt, signed HttpOnly cookies, audit log) and the CI gate, then deployed it on a single EC2 instance with Nginx, pm2, MySQL and Let's Encrypt.",
+    role: "Backend and frontend developer on a 4-person team (Oct 2026 – present). I own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting, and constant-time forgot-password handling (unknown and known emails both answer in ~153 ms). I built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints. I deploy and run it on AWS EC2; CI with 72 unit tests and an OpenAPI contract check gates every pull request.",
+    proof: [
+      { label: "My pull requests", url: "https://github.com/abe-garage-team/abe-garage/pulls?q=is%3Apr+author%3Ahana-Berhe" },
+      { label: "Contributors", url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors" },
+    ],
     stack: ["React", "Node.js", "Express", "MySQL", "AWS EC2", "Nginx"],
     image: abeGarageShot,
     imageAlt:
@@ -37,7 +41,7 @@ export const projects = [
     name: "Evangadi Forum",
     tags: [
       { label: "AI & RAG", tone: "violet" },
-      { label: "Team lead", tone: "pink" },
+      { label: "Team lead · 8 people", tone: "pink" },
     ],
     description:
       "A developer Q&A forum where search understands meaning, an assistant answers only from the forum and your own PDFs, and every AI answer shows its sources.",
@@ -47,15 +51,20 @@ export const projects = [
       "AI assistant with citations",
       "Answer Fit check",
       "Discussion rooms",
-      "101 automated tests, CI on every PR",
+      "103 automated tests, CI on every PR",
     ],
-    role: "Led the 8-member team across four milestones: Trello tasks, three check-ins a week, every pull request reviewed and merged. Built the project scaffolding, the Answer Fit assessment, the RAG Documents page, the AI chat service (parallel search, privacy lock, citation check, rate limit) and the discussion-room messaging API. After the course code review, hardened the deployment alone: split rate limiters, expired-vs-invalid token handling, CORS allow-list, database TLS, proxy-aware limits, with tests for each.",
+    role: "Led the 8-person team across four milestones (Sep – Oct 2026) to live deployment: planned the work in Trello, merged 40 of my teammates' 46 merged pull requests and reviewed 41, main always runnable. Built the question feed, the Answer Fit assessment, the AI chat assistant (parallel search, privacy lock, citation check, rate limit) and discussion-room messaging; co-built the RAG Documents feature. After the course code review, hardened the deployment alone: constant-time login, HS256 pinning, expired-vs-invalid tokens, CORS allow-list, database TLS and a health route, each with tests and CI on every PR.",
+    proof: [
+      { label: "Teammates' PRs I merged", url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+is%3Amerged+-author%3Ahana-Berhe" },
+      { label: "PRs I reviewed", url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+reviewed-by%3Ahana-Berhe+-author%3Ahana-Berhe" },
+      { label: "Contributors", url: "https://github.com/hana-Berhe/EvangadiForum/graphs/contributors" },
+    ],
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "pdf-parse"],
     image: evangadiForumShot,
     imageAlt:
       "Evangadi Forum dashboard: a personal greeting, forum stats, and a discussion feed with keyword and semantic search",
     liveUrl: "https://evangadi-forum-xi-jade.vercel.app",
-    repoUrl: "https://github.com/hana-Berhe/evangadi-forum-ai",
+    repoUrl: "https://github.com/hana-Berhe/EvangadiForum",
   },
   {
     id: "chatgpt-clone",
@@ -93,7 +102,7 @@ export const projects = [
       "Hover previews & trailers",
       "Browse by language, search",
     ],
-    role: "Coordinated the original 7-person frontend team (shared repo, Trello, PR review), then built the backend alone: auth with Helmet and validation, My List and ratings in MySQL, and Gemini picks verified against TMDB with a non-AI fallback.",
+    role: "Started as a 7-person frontend team project; in this repository I built the backend alone: auth with Helmet and validation, My List and ratings in MySQL, and Gemini picks verified against TMDB with a non-AI fallback.",
     stack: ["React", "Redux Toolkit", "Express 5", "MySQL", "TMDB", "Gemini"],
     image: streamflexShot,
     imageAlt:

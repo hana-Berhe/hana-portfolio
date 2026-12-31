@@ -1,11 +1,11 @@
 // Newest first. Each entry renders as one card in the Experience section.
 export const experience = [
   {
-    tag: "Leadership",
-    when: "Nov 2026 – present",
-    title: "Team Lead & Backend Developer — Abe Garage",
-    org: "4-member development team",
-    body: "Designed and built the authentication layer (server-side sessions, scrypt password hashing, rate limiting, one-time password reset, audit log), set up the CI gate, reviewed teammates' pull requests and deployed the application end to end on AWS with Nginx, pm2, MySQL and Let's Encrypt.",
+    tag: "Engineering",
+    when: "Oct 2026 – present",
+    title: "Backend & Frontend Developer — Abe Garage",
+    org: "4-person development team",
+    body: "Own the authentication and security layer (server-side sessions, scrypt password hashing, rate limiting, constant-time password reset, audit log); built the frontend foundation and the auth, employees, settings, vehicle and My Jobs pages; deploy and run the application on AWS with Nginx, pm2, MySQL and Let's Encrypt behind a CI gate.",
   },
   {
     tag: "Training",
@@ -16,10 +16,10 @@ export const experience = [
   },
   {
     tag: "Leadership",
-    when: "2026",
+    when: "Sep – Oct 2026",
     title: "Team Lead — Evangadi Forum",
-    org: "8-member development team",
-    body: "Coordinated collaborative development of an AI-powered Q&A platform, supported planning and code integration, and contributed to semantic search, AI answer assessment and RAG features.",
+    org: "8-person development team",
+    body: "Ran the team across four milestones: planned the work in Trello, merged 40 of my teammates' pull requests and reviewed 41, main branch always runnable. Built the question feed, Answer Fit, the AI chat service and room messaging; co-built the RAG Documents feature; hardened the deployment alone after the course code review.",
   },
   {
     tag: "Business",
