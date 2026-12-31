@@ -18,7 +18,7 @@ export default function About() {
       aria-labelledby="about-title"
       className="border-t border-line-soft bg-ink-2"
     >
-      <div className="mx-auto max-w-[1180px] px-5 py-20 sm:px-8 md:py-28">
+      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 md:py-20">
         <SectionHeading id="about-title" title="About" highlight="Me" />
 
         <div className="grid gap-14 lg:grid-cols-[1.3fr_1fr]">
@@ -27,14 +27,14 @@ export default function About() {
               An electrical engineer who found her craft in building software.
             </p>
             <p>
-              I’m a full-stack developer based in Winnipeg, Canada, with
-              a background in electrical engineering, technical leadership, and
+              I’m a full-stack developer based in Winnipeg, Canada, with a
+              background in electrical engineering, technical leadership, and
               business management.
             </p>
             <p>
               Since completing six months of full-stack training, I’ve built and
-              deployed applications with React, Node.js, Express, MySQL and Gemini
-              AI — most recently a production system on AWS with its own
+              deployed applications with React, Node.js, Express, MySQL and
+              Gemini AI — most recently a production system on AWS with its own
               authentication, rate limiting and audit logging.
             </p>
             <p>

@@ -3,6 +3,7 @@ import chatgptCloneShot from "../assets/chatgpt-clone.webp";
 import streamflexShot from "../assets/streamflex.webp";
 import abeGarageShot from "../assets/abe-garage.webp";
 import abeGarageWorkspaceShot from "../assets/abe-garage-workspace.webp";
+import evangadiForumRagShot from "../assets/evangadi-forum-rag.webp";
 
 export const projects = [
   {
@@ -26,8 +27,14 @@ export const projects = [
     ],
     role: "Backend and frontend developer on a 4-person team (Oct 2026 – present). I own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting, and aligned forgot-password response times for unknown and known emails (~153 ms each, to mitigate account enumeration). I built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints. I deploy and run it on AWS EC2; CI with 72 unit tests and an OpenAPI contract check runs on every pull request.",
     proof: [
-      { label: "My pull requests", url: "https://github.com/abe-garage-team/abe-garage/pulls?q=is%3Apr+author%3Ahana-Berhe" },
-      { label: "Contributors", url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors" },
+      {
+        label: "My pull requests",
+        url: "https://github.com/abe-garage-team/abe-garage/pulls?q=is%3Apr+author%3Ahana-Berhe",
+      },
+      {
+        label: "Contributors",
+        url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors",
+      },
     ],
     stack: ["React", "Node.js", "Express", "MySQL", "AWS EC2", "Nginx"],
     image: abeGarageWorkspaceShot,
@@ -59,16 +66,32 @@ export const projects = [
       "Discussion rooms",
       "103 automated tests, CI on every PR",
     ],
-    role: "Led the 8-person team across four milestones (Sep – Oct 2026) to live deployment: planned the work in Trello, merged 40 of my teammates' 46 merged pull requests and reviewed 41, main always runnable. Built the question feed, the Answer Fit assessment, the AI chat assistant (parallel search, privacy lock, citation check, rate limit) and discussion-room messaging; co-built the RAG Documents feature. After the course code review, hardened the deployment alone: constant-time login, HS256 pinning, expired-vs-invalid tokens, CORS allow-list, database TLS and a health route, each with tests and CI on every PR.",
+    role: "Led the 8-person team across four milestones (Sep – Oct 2026) to live deployment: planned the work in Trello, merged 40 of my teammates' 46 merged pull requests and reviewed 41. Built the question feed, the Answer Fit assessment, the AI chat assistant (parallel search, privacy lock, citation check, rate limit) and discussion-room messaging; co-built the RAG Documents feature. After the course code review, hardened the deployment alone: constant-time login, HS256 pinning, expired-vs-invalid tokens, CORS allow-list, database TLS and a health route, each with tests and CI on every PR.",
     proof: [
-      { label: "Teammates' PRs I merged", url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+is%3Amerged+-author%3Ahana-Berhe" },
-      { label: "PRs I reviewed", url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+reviewed-by%3Ahana-Berhe+-author%3Ahana-Berhe" },
-      { label: "Contributors", url: "https://github.com/hana-Berhe/EvangadiForum/graphs/contributors" },
+      {
+        label: "Teammates' PRs I merged",
+        url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+is%3Amerged+-author%3Ahana-Berhe",
+      },
+      {
+        label: "PRs I reviewed",
+        url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+reviewed-by%3Ahana-Berhe+-author%3Ahana-Berhe",
+      },
+      {
+        label: "Contributors",
+        url: "https://github.com/hana-Berhe/EvangadiForum/graphs/contributors",
+      },
     ],
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "pdf-parse"],
-    image: evangadiForumShot,
+    image: evangadiForumRagShot,
     imageAlt:
-      "Evangadi Forum dashboard: a personal greeting, forum stats, and a discussion feed with keyword and semantic search",
+      "Evangadi Forum assistant answering 'what is Node' with numbered inline citations and ranked sources: a forum thread and an uploaded PDF",
+    imageCaption:
+      "Assistant answer grounded in a forum thread and an uploaded PDF — inline citations, ranked sources",
+    secondImage: evangadiForumShot,
+    secondImageAlt:
+      "Evangadi Forum home: question feed with keyword and semantic search",
+    secondImageCaption: "Home — feed, keyword and semantic search",
+
     liveUrl: "https://evangadi-forum-xi-jade.vercel.app",
     repoUrl: "https://github.com/hana-Berhe/EvangadiForum",
   },
