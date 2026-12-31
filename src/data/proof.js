@@ -5,7 +5,7 @@ const forum = "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr";
 export const proof = [
   {
     value: "39 / 67",
-    label: "Abe Garage pull requests authored by me",
+    label: "Abe Garage pull requests I authored",
     href: `${garage}+author%3Ahana-Berhe`,
   },
   {

@@ -2,6 +2,7 @@ import evangadiForumShot from "../assets/evangadi-forum.webp";
 import chatgptCloneShot from "../assets/chatgpt-clone.webp";
 import streamflexShot from "../assets/streamflex.webp";
 import abeGarageShot from "../assets/abe-garage.webp";
+import abeGarageWorkspaceShot from "../assets/abe-garage-workspace.webp";
 
 export const projects = [
   {
@@ -23,15 +24,20 @@ export const projects = [
       "Technician job board",
       "45-endpoint REST API",
     ],
-    role: "Backend and frontend developer on a 4-person team (Oct 2026 – present). I own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting, and constant-time forgot-password handling (unknown and known emails both answer in ~153 ms). I built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints. I deploy and run it on AWS EC2; CI with 72 unit tests and an OpenAPI contract check gates every pull request.",
+    role: "Backend and frontend developer on a 4-person team (Oct 2026 – present). I own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting, and aligned forgot-password response times for unknown and known emails (~153 ms each, to mitigate account enumeration). I built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints. I deploy and run it on AWS EC2; CI with 72 unit tests and an OpenAPI contract check runs on every pull request.",
     proof: [
       { label: "My pull requests", url: "https://github.com/abe-garage-team/abe-garage/pulls?q=is%3Apr+author%3Ahana-Berhe" },
       { label: "Contributors", url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors" },
     ],
     stack: ["React", "Node.js", "Express", "MySQL", "AWS EC2", "Nginx"],
-    image: abeGarageShot,
+    image: abeGarageWorkspaceShot,
     imageAlt:
-      "Abe Garage home page: hero banner with the garage's services and a Check my car tracker",
+      "Abe Garage workshop: the Orders page as a technician, with customer, vehicle, ready-by date, total, payment and status for each order",
+    imageCaption: "Workshop — orders list, technician view (demo data)",
+    secondImage: abeGarageShot,
+    secondImageAlt:
+      "Abe Garage public site: landing page with the Check my car tracker",
+    secondImageCaption: "Public site and customer tracker",
     liveUrl: "https://garage.hanadev.dev",
     repoUrl: "https://github.com/abe-garage-team/abe-garage",
   },

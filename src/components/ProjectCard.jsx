@@ -18,15 +18,38 @@ function Screenshot({ project, className = "" }) {
     );
   }
   return (
-    <img
-      src={project.image}
-      alt={project.imageAlt}
-      loading="lazy"
-      decoding="async"
-      width="1310"
-      height="819"
-      className={`aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top ${className}`}
-    />
+    <figure className={`flex flex-col gap-3 ${className}`}>
+      <img
+        src={project.image}
+        alt={project.imageAlt}
+        loading="lazy"
+        decoding="async"
+        width="1310"
+        height="819"
+        className="aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top"
+      />
+      {project.imageCaption && (
+        <figcaption className="font-mono text-[12px] text-subtle">{project.imageCaption}</figcaption>
+      )}
+      {project.secondImage && (
+        <>
+          <img
+            src={project.secondImage}
+            alt={project.secondImageAlt}
+            loading="lazy"
+            decoding="async"
+            width="1310"
+            height="819"
+            className="aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top"
+          />
+          {project.secondImageCaption && (
+            <figcaption className="font-mono text-[12px] text-subtle">
+              {project.secondImageCaption}
+            </figcaption>
+          )}
+        </>
+      )}
+    </figure>
   );
 }
 
@@ -47,7 +70,7 @@ export default function ProjectCard({ project }) {
     >
       <Screenshot
         project={project}
-        className={featured ? "lg:w-[54%] lg:shrink-0" : ""}
+        className={featured ? "lg:w-[54%] lg:shrink-0 lg:self-start" : ""}
       />
 
       <div className="flex min-w-0 flex-col gap-4">
