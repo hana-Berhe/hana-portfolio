@@ -25,7 +25,13 @@ export const projects = [
       "Technician job board",
       "45-endpoint REST API",
     ],
-    role: "Backend and frontend developer on a 4-person team (Oct 2026 – present). I own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting, and aligned forgot-password response times for unknown and known emails (~153 ms each, to mitigate account enumeration). I built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints. I deploy and run it on AWS EC2; CI with 72 unit tests and an OpenAPI contract check runs on every pull request.",
+    role: "Backend and frontend developer on a 4-person team, October 2026 – present.",
+    highlights: [
+      "Own the authentication and security layer: server-side sessions in an HMAC-signed HttpOnly cookie, scrypt hashing, role guards, CSRF origin check, MySQL-backed rate limiting.",
+      "Mitigated password-reset account enumeration by aligning response times for known and unknown emails (~153 ms each, measured in DevTools; 61 ms vs 153 ms before).",
+      "Built the frontend foundation and the auth, employees, settings, vehicle and technician My Jobs pages, plus the employees, settings and one-time install endpoints.",
+      "Deploy and run it on AWS EC2 (Nginx, pm2, MySQL, Let's Encrypt); CI with 84 tests (72 backend, 12 frontend) and an OpenAPI contract check runs on every pull request.",
+    ],
     proof: [
       {
         label: "My pull requests",
@@ -33,7 +39,7 @@ export const projects = [
       },
       {
         label: "Contributors",
-        url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors",
+        url: "https://github.com/abe-garage-team/abe-garage/graphs/contributors?all=1",
       },
     ],
     stack: ["React", "Node.js", "Express", "MySQL", "AWS EC2", "Nginx"],
@@ -57,7 +63,7 @@ export const projects = [
       { label: "Team lead · 8 people", tone: "pink" },
     ],
     description:
-      "A developer Q&A forum where search understands meaning, an assistant answers only from the forum and your own PDFs, and every AI answer shows its sources.",
+      "A developer Q&A forum where search understands meaning and an assistant answers from the forum and your own PDFs, citing its sources, with grounded-answer checks.",
     features: [
       "Semantic search",
       "Ask your PDF (RAG)",
@@ -66,19 +72,25 @@ export const projects = [
       "Discussion rooms",
       "103 automated tests, CI on every PR",
     ],
-    role: "Led the 8-person team across four milestones (Sep – Oct 2026) to live deployment: planned the work in Trello, merged 40 of my teammates' 46 merged pull requests and reviewed 41. Built the question feed, the Answer Fit assessment, the AI chat assistant (parallel search, privacy lock, citation check, rate limit) and discussion-room messaging; co-built the RAG Documents feature. After the course code review, hardened the deployment alone: constant-time login, HS256 pinning, expired-vs-invalid tokens, CORS allow-list, database TLS and a health route, each with tests and CI on every PR.",
+    role: "Team lead and developer on an 8-person team, September – October 2026; sole maintainer since.",
+    highlights: [
+      "Led the team across four milestones to live deployment: planned the work in Trello and merged 40 of my teammates' 46 merged pull requests.",
+      "Built the question feed, the Answer Fit assessment, the AI chat assistant (parallel search, privacy lock, citation check, rate limit) and discussion-room messaging; co-built the RAG Documents feature.",
+      "Independently hardened the maintained forum after the course code review: login timing mitigation, HS256 pinning, expired-vs-invalid token handling, CORS allow-list, database TLS, health endpoint.",
+      "Added GitHub Actions CI; 103 tests (86 backend, 17 frontend) run on every pull request.",
+    ],
     proof: [
+      {
+        label: "My pull requests",
+        url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+author%3Ahana-Berhe",
+      },
       {
         label: "Teammates' PRs I merged",
         url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+is%3Amerged+-author%3Ahana-Berhe",
       },
       {
-        label: "PRs I reviewed",
-        url: "https://github.com/hana-Berhe/EvangadiForum/pulls?q=is%3Apr+reviewed-by%3Ahana-Berhe+-author%3Ahana-Berhe",
-      },
-      {
         label: "Contributors",
-        url: "https://github.com/hana-Berhe/EvangadiForum/graphs/contributors",
+        url: "https://github.com/hana-Berhe/EvangadiForum/graphs/contributors?all=1",
       },
     ],
     stack: ["React", "Node.js", "Express", "MySQL", "Gemini", "pdf-parse"],

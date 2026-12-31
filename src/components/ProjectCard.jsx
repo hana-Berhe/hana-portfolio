@@ -29,7 +29,9 @@ function Screenshot({ project, className = "" }) {
         className="aspect-[16/10] w-full rounded-[14px] border border-[#3a3d5a] object-cover object-left-top"
       />
       {project.imageCaption && (
-        <figcaption className="font-mono text-[12px] text-subtle">{project.imageCaption}</figcaption>
+        <figcaption className="font-mono text-[12px] text-subtle">
+          {project.imageCaption}
+        </figcaption>
       )}
       {project.secondImage && (
         <>
@@ -106,6 +108,20 @@ export default function ProjectCard({ project }) {
             <dt className="w-[52px] shrink-0 font-semibold text-white">Role</dt>
             <dd className="text-muted">{project.role}</dd>
           </div>
+          {project.highlights && (
+            <div className="flex gap-3">
+              <dt className="w-[52px] shrink-0 font-semibold text-white">
+                Work
+              </dt>
+              <dd className="min-w-0">
+                <ul className="flex list-disc flex-col gap-1.5 pl-4 text-muted marker:text-violet-tint">
+                  {project.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </dd>
+            </div>
+          )}
           <div className="flex gap-3">
             <dt className="w-[52px] shrink-0 font-semibold text-white">
               Stack

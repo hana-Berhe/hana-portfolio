@@ -14,9 +14,9 @@ export const proof = [
     href: `${forum}+is%3Amerged+-author%3Ahana-Berhe`,
   },
   {
-    value: "41",
-    label: "teammates' pull requests I reviewed on Evangadi Forum",
-    href: `${forum}+reviewed-by%3Ahana-Berhe+-author%3Ahana-Berhe`,
+    value: "61 / 115",
+    label: "Evangadi Forum pull requests I authored",
+    href: `${forum}+author%3Ahana-Berhe`,
   },
   {
     value: "187",

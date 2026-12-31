@@ -5,7 +5,7 @@ export const experience = [
     when: "Oct 2026 – present",
     title: "Backend & Frontend Developer — Abe Garage",
     org: "4-person development team",
-    body: "Own the authentication and security layer (server-side sessions, scrypt password hashing, rate limiting, constant-time password reset, audit log); built the frontend foundation and the auth, employees, settings, vehicle and My Jobs pages; deploy and run the application on AWS with Nginx, pm2, MySQL and Let's Encrypt behind a CI gate.",
+    body: "Own the authentication and security layer (server-side sessions, scrypt password hashing, rate limiting, password-reset timing mitigation, audit log); built the frontend foundation and the auth, employees, settings, vehicle and My Jobs pages; deploy and run the application on AWS with Nginx, pm2, MySQL and Let's Encrypt, with CI checks on every pull request.",
   },
   {
     tag: "Training",
@@ -19,7 +19,7 @@ export const experience = [
     when: "Sep – Oct 2026",
     title: "Team Lead — Evangadi Forum",
     org: "8-person development team",
-    body: "Ran the team across four milestones: planned the work in Trello, merged 40 of my teammates' pull requests and reviewed 41, main branch always runnable. Built the question feed, Answer Fit, the AI chat service and room messaging; co-built the RAG Documents feature; hardened the deployment alone after the course code review.",
+    body: "Ran the team across four milestones: planned the work in Trello, merged 40 of my teammates' pull requests. Built the question feed, Answer Fit, the AI chat service and room messaging; co-built the RAG Documents feature; independently hardened the maintained forum after the course code review.",
   },
   {
     tag: "Business",
